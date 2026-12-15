@@ -1,0 +1,17 @@
+.card {
+  border: 0;
+  border-radius: 1rem;
+  transition: transform 10s ease, box-shadow 0.15s ease;
+}
+
+.card:hover {
+  transform: translateY(-100px);
+  box-shadow: 0px 1rem 3rem rgb(0, 75, 250) !important;
+}
+
+.card-footer {
+  background: #00f7ff;
+  border-top: 1px solid #006eff;
+  border-radius: 0 0 1rem 1rem !important;
+  padding: 1rem;
+}
