@@ -117,7 +117,7 @@ export default function PhoneList() {
                   Marka: <strong>{phone.brand}</strong>
                 </p>
                 <p className="mb-2">
-                  Ar: <strong>{phone.price}  * 343.3 Ft</strong>
+                  Ar: <strong>{phone.price}$ </strong>
                 </p>
                 <p className="mb-2">
                   Keszlets: <strong>{phone.stock} db</strong>
